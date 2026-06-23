@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin-dashboard.html" class="active">Admin</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Logout</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-body">
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="dashboard-sidebar-header">
+        <img src="images/stackly logo.webp" alt="Stackly">
+        <h2>Stackly<span>Organic</span></h2>
+      </div>
+      <div class="dashboard-sidebar-user">
+        <div class="avatar" data-user="initial">A</div>
+        <div class="user-info">
+          <h4 data-user="name">Admin</h4>
+          <span data-user="role">admin</span>
+        </div>
+      </div>
+      <nav class="dashboard-sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="admin-dashboard.html" class="active"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="admin-products.html"><i class="fas fa-box"></i> Products</a>
+        <a href="admin-orders.html"><i class="fas fa-shopping-cart"></i> Orders</a>
+        <a href="admin-users.html"><i class="fas fa-users"></i> Users</a>
+      </nav>
+      <div class="dashboard-sidebar-footer">
+        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <button class="dashboard-toggle" id="dashboardToggle"><i class="fas fa-bars"></i></button>
+
+      <div class="dashboard-topbar">
+        <h1>Admin Dashboard <span data-user="welcome">Manage your farm store</span></h1>
+        
+      </div>
+
+      <div class="dashboard-stats">
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon green"><i class="fas fa-box"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>48</h3>
+            <p>Total Products</p>
+            <span class="change up">+4 this month</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon orange"><i class="fas fa-shopping-cart"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>156</h3>
+            <p>Total Orders</p>
+            <span class="change up">+18 this week</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon blue"><i class="fas fa-users"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>342</h3>
+            <p>Registered Users</p>
+            <span class="change up">+12 this week</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon teal"><i class="fas fa-dollar-sign"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>$12,840</h3>
+            <p>Total Revenue</p>
+            <span class="change up">+8.5% vs last month</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-shopping-cart"></i> Recent Orders</h3>
+              <a href="admin-orders.html">Manage Orders <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="dashboard-card-body">
+              <table class="dashboard-table">
+                <thead>
+                  <tr>
+                    <th>Order</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0842</td>
+                    <td data-label="Customer">John Doe</td>
+                    <td data-label="Date">Jun 14, 2026</td>
+                    <td data-label="Status"><span class="status delivered">Delivered</span></td>
+                    <td data-label="Total">$42.50</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0841</td>
+                    <td data-label="Customer">Sarah Smith</td>
+                    <td data-label="Date">Jun 13, 2026</td>
+                    <td data-label="Status"><span class="status pending">Pending</span></td>
+                    <td data-label="Total">$28.00</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0840</td>
+                    <td data-label="Customer">Mike Johnson</td>
+                    <td data-label="Date">Jun 12, 2026</td>
+                    <td data-label="Status"><span class="status shipped">Shipped</span></td>
+                    <td data-label="Total">$65.30</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0839</td>
+                    <td data-label="Customer">Emily Davis</td>
+                    <td data-label="Date">Jun 11, 2026</td>
+                    <td data-label="Status"><span class="status cancelled">Cancelled</span></td>
+                    <td data-label="Total">$15.75</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0838</td>
+                    <td data-label="Customer">Lisa Brown</td>
+                    <td data-label="Date">Jun 10, 2026</td>
+                    <td data-label="Status"><span class="status delivered">Delivered</span></td>
+                    <td data-label="Total">$33.90</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-activity"></i> Recent Activity</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <ul class="activity-list">
+                <li>
+                  <div class="activity-icon green"><i class="fas fa-plus"></i></div>
+                  <div class="activity-text">
+                    <p>New product added: Organic Tomatoes</p>
+                    <span>2 hours ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon orange"><i class="fas fa-shopping-cart"></i></div>
+                  <div class="activity-text">
+                    <p>New order #ORD-2026-0842 placed</p>
+                    <span>4 hours ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon blue"><i class="fas fa-user-plus"></i></div>
+                  <div class="activity-text">
+                    <p>New user registered: Sarah Smith</p>
+                    <span>6 hours ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon green"><i class="fas fa-check"></i></div>
+                  <div class="activity-text">
+                    <p>Order #ORD-2026-0838 marked as delivered</p>
+                    <span>1 day ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon red"><i class="fas fa-times"></i></div>
+                  <div class="activity-text">
+                    <p>Order #ORD-2026-0839 cancelled by customer</p>
+                    <span>1 day ago</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="dashboard-card" style="margin-top: 25px;">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <div class="quick-actions">
+                <a href="#" class="quick-action-btn">
+                  <i class="fas fa-plus-circle"></i>
+                  <span>Add Product</span>
+                </a>
+                <a href="#" class="quick-action-btn">
+                  <i class="fas fa-truck"></i>
+                  <span>Update Order</span>
+                </a>
+                <a href="#" class="quick-action-btn">
+                  <i class="fas fa-users"></i>
+                  <span>Manage Users</span>
+                </a>
+                <a href="#" class="quick-action-btn">
+                  <i class="fas fa-chart-line"></i>
+                  <span>View Reports</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-card" style="margin-top: 25px;">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-chart-bar"></i> Weekly Sales</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <div class="chart-placeholder">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar active"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+              </div>
+              <p style="text-align: center; font-size: 0.75rem; color: var(--text-light); margin-top: 8px;">Mon Tue Wed Thu Fri Sat Sun</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-card">
+        <div class="dashboard-card-header">
+          <h3><i class="fas fa-box"></i> Top Selling Products</h3>
+          <a href="admin-products.html">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="dashboard-card-body">
+          <div class="dashboard-products-grid">
+            <div class="dashboard-product-item">
+              <img src="images/product-vegetables.webp" alt="Fresh Vegetables">
+              <div class="item-info">
+                <h4>Fresh Veggie Box</h4>
+                <p>Sold: 234</p>
+                <div class="price">$24.99</div>
+              </div>
+            </div>
+            <div class="dashboard-product-item">
+              <img src="images/product-berries.webp" alt="Organic Berries">
+              <div class="item-info">
+                <h4>Organic Berries</h4>
+                <p>Sold: 189</p>
+                <div class="price">$8.99</div>
+              </div>
+            </div>
+            <div class="dashboard-product-item">
+              <img src="images/product-honey.webp" alt="Raw Honey">
+              <div class="item-info">
+                <h4>Raw Honey</h4>
+                <p>Sold: 156</p>
+                <div class="price">$12.50</div>
+              </div>
+            </div>
+            <div class="dashboard-product-item">
+              <img src="images/product-fruits.webp" alt="Seasonal Fruits">
+              <div class="item-info">
+                <h4>Seasonal Fruits</h4>
+                <p>Sold: 142</p>
+                <div class="price">$18.99</div>
+              </div>
+            </div>
+            <div class="dashboard-product-item">
+              <img src="images/product-eggs.webp" alt="Free Range Eggs">
+              <div class="item-info">
+                <h4>Free Range Eggs</h4>
+                <p>Sold: 128</p>
+                <div class="price">$6.99</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

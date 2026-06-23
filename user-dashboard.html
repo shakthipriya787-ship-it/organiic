@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="user-dashboard.html" class="active">Dashboard</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Logout</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-body">
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="dashboard-sidebar-header">
+        <img src="images/stackly logo.webp" alt="Stackly">
+        <h2>Stackly<span>Organic</span></h2>
+      </div>
+      <div class="dashboard-sidebar-user">
+        <div class="avatar" data-user="initial">J</div>
+        <div class="user-info">
+          <h4 data-user="name">User</h4>
+          <span data-user="role">user</span>
+        </div>
+      </div>
+      <nav class="dashboard-sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="user-dashboard.html" class="active"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a>
+        <a href="user-wishlist.html"><i class="fas fa-heart"></i> Wishlist</a>
+      </nav>
+      <div class="dashboard-sidebar-footer">
+        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <button class="dashboard-toggle" id="dashboardToggle"><i class="fas fa-bars"></i></button>
+
+      <div class="dashboard-topbar">
+        <h1>Dashboard <span data-user="welcome">Welcome back!</span></h1>
+        
+      </div>
+
+      <div class="dashboard-stats">
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon green"><i class="fas fa-shopping-bag"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>12</h3>
+            <p>Total Orders</p>
+            <span class="change up">+2 this month</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon orange"><i class="fas fa-shopping-cart"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>3</h3>
+            <p>In Cart</p>
+            <span class="change up">+1 today</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon blue"><i class="fas fa-heart"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>8</h3>
+            <p>Wishlist</p>
+            <span class="change up">+2 this week</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon purple"><i class="fas fa-star"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>450</h3>
+            <p>Loyalty Points</p>
+            <span class="change up">+50 earned</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-clock"></i> Recent Orders</h3>
+              <a href="user-orders.html">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="dashboard-card-body">
+              <table class="dashboard-table">
+                <thead>
+                  <tr>
+                    <th>Order</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0842</td>
+                    <td data-label="Date">Jun 14, 2026</td>
+                    <td data-label="Status"><span class="status delivered">Delivered</span></td>
+                    <td data-label="Total">$42.50</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0791</td>
+                    <td data-label="Date">Jun 08, 2026</td>
+                    <td data-label="Status"><span class="status shipped">Shipped</span></td>
+                    <td data-label="Total">$28.00</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0735</td>
+                    <td data-label="Date">May 30, 2026</td>
+                    <td data-label="Status"><span class="status pending">Pending</span></td>
+                    <td data-label="Total">$15.75</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Order">#ORD-2026-0689</td>
+                    <td data-label="Date">May 22, 2026</td>
+                    <td data-label="Status"><span class="status delivered">Delivered</span></td>
+                    <td data-label="Total">$56.20</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="dashboard-card" style="margin-top: 25px;">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-heart"></i> Your Wishlist</h3>
+              <a href="user-wishlist.html">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="dashboard-card-body">
+              <div class="wishlist-grid">
+                <div class="wishlist-item">
+                  <img src="images/product-berries.webp" alt="Organic Berries">
+                  <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+                  <div class="wishlist-info">
+                    <h4>Organic Berries</h4>
+                    <div class="price">$8.99</div>
+                  </div>
+                </div>
+                <div class="wishlist-item">
+                  <img src="images/product-honey.webp" alt="Raw Honey">
+                  <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+                  <div class="wishlist-info">
+                    <h4>Raw Honey</h4>
+                    <div class="price">$12.50</div>
+                  </div>
+                </div>
+                <div class="wishlist-item">
+                  <img src="images/product-herbs.webp" alt="Fresh Herbs">
+                  <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+                  <div class="wishlist-info">
+                    <h4>Fresh Herbs</h4>
+                    <div class="price">$5.99</div>
+                  </div>
+                </div>
+                <div class="wishlist-item">
+                  <img src="images/product-tea.webp" alt="Herbal Tea">
+                  <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+                  <div class="wishlist-info">
+                    <h4>Herbal Tea</h4>
+                    <div class="price">$9.25</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-user"></i> My Profile</h3>
+              <a href="user-profile.html"><i class="fas fa-edit"></i></a>
+            </div>
+            <div class="dashboard-card-body">
+              <div class="dashboard-profile">
+                <div class="avatar-large" data-user="initial">J</div>
+                <h3 data-user="name">User</h3>
+                <span class="role-badge user" data-user="role">User</span>
+                <div class="profile-details">
+                  <div class="detail-row">
+                    <span>Email</span>
+                    <span data-user="email">user@gmail.com</span>
+                  </div>
+                  <div class="detail-row">
+                    <span>Phone</span>
+                    <span>+1 (555) 987-6543</span>
+                  </div>
+                  <div class="detail-row">
+                    <span>Member Since</span>
+                    <span>Jan 2026</span>
+                  </div>
+                  <div class="detail-row">
+                    <span>Address</span>
+                    <span>456 Oak St, Green Valley</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-card" style="margin-top: 25px;">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <div class="quick-actions">
+                <a href="products.html" class="quick-action-btn">
+                  <i class="fas fa-shopping-bag"></i>
+                  <span>Shop Products</span>
+                </a>
+                <a href="#" class="quick-action-btn">
+                  <i class="fas fa-redo"></i>
+                  <span>Reorder</span>
+                </a>
+                <a href="#" class="quick-action-btn">
+                  <i class="fas fa-truck"></i>
+                  <span>Track Order</span>
+                </a>
+                <a href="#" class="quick-action-btn">
+                  <i class="fas fa-headset"></i>
+                  <span>Get Help</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-card" style="margin-top: 25px;">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-bell"></i> Recent Activity</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <ul class="activity-list">
+                <li>
+                  <div class="activity-icon green"><i class="fas fa-check"></i></div>
+                  <div class="activity-text">
+                    <p>Order #ORD-2026-0842 delivered</p>
+                    <span>2 days ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon blue"><i class="fas fa-shipping-fast"></i></div>
+                  <div class="activity-text">
+                    <p>Order #ORD-2026-0791 has been shipped</p>
+                    <span>5 days ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon orange"><i class="fas fa-gift"></i></div>
+                  <div class="activity-text">
+                    <p>You earned 50 loyalty points!</p>
+                    <span>1 week ago</span>
+                  </div>
+                </li>
+                <li>
+                  <div class="activity-icon green"><i class="fas fa-heart"></i></div>
+                  <div class="activity-text">
+                    <p>Added Organic Berries to wishlist</span>
+                    <span>1 week ago</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users - GreenHarvest</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin-dashboard.html" class="active">Admin</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Logout</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-body">
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="dashboard-sidebar-header">
+        <img src="images/stackly logo.webp" alt="Stackly">
+        <h2>Green<span>Harvest</span></h2>
+      </div>
+      <div class="dashboard-sidebar-user">
+        <div class="avatar" data-user="initial">A</div>
+        <div class="user-info">
+          <h4 data-user="name">Admin</h4>
+          <span data-user="role">admin</span>
+        </div>
+      </div>
+      <nav class="dashboard-sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="admin-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="admin-products.html"><i class="fas fa-box"></i> Products</a>
+        <a href="admin-orders.html"><i class="fas fa-shopping-cart"></i> Orders</a>
+        <a href="admin-users.html" class="active"><i class="fas fa-users"></i> Users</a>
+      </nav>
+      <div class="dashboard-sidebar-footer">
+        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <button class="dashboard-toggle" id="dashboardToggle"><i class="fas fa-bars"></i></button>
+
+      <div class="dashboard-topbar">
+        <h1>Users <span>Manage registered customers</span></h1>
+       
+      </div>
+
+      <div class="dashboard-stats">
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon green"><i class="fas fa-users"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>342</h3>
+            <p>Total Users</p>
+            <span class="change up">+12 this week</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon blue"><i class="fas fa-user-plus"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>28</h3>
+            <p>New This Month</p>
+            <span class="change up">+15% vs last month</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon orange"><i class="fas fa-shopping-bag"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>186</h3>
+            <p>Active Buyers</p>
+            <span class="change up">+8 this week</span>
+          </div>
+        </div>
+        <div class="dashboard-stat-card">
+          <div class="dashboard-stat-icon purple"><i class="fas fa-shield-alt"></i></div>
+          <div class="dashboard-stat-info">
+            <h3>3</h3>
+            <p>Admins</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-card">
+        <div class="dashboard-card-header">
+          <h3><i class="fas fa-users"></i> All Users</h3>
+          <div class="dashboard-search" style="min-width: 160px;">
+            <i class="fas fa-filter"></i>
+            <select style="border: none; background: transparent; outline: none; width: 100%; padding: 8px 0; font-size: 0.85rem; color: var(--text-dark); cursor: pointer;">
+              <option value="all">All Users</option>
+              <option value="user">Users</option>
+              <option value="admin">Admins</option>
+            </select>
+          </div>
+        </div>
+        <div class="dashboard-card-body">
+          <table class="dashboard-table">
+            <thead>
+              <tr>
+                <th>User</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Orders</th>
+                <th>Joined</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="User">
+                  <div class="product-cell">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;">JD</div>
+                    John Doe
+                  </div>
+                </td>
+                <td data-label="Email">john@gmail.com</td>
+                <td data-label="Role"><span class="status delivered">User</span></td>
+                <td data-label="Orders">12</td>
+                <td data-label="Joined">Jan 2026</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td data-label="User">
+                  <div class="product-cell">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--green-primary); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;">SS</div>
+                    Sarah Smith
+                  </div>
+                </td>
+                <td data-label="Email">sarah@gmail.com</td>
+                <td data-label="Role"><span class="status delivered">User</span></td>
+                <td data-label="Orders">8</td>
+                <td data-label="Joined">Mar 2026</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td data-label="User">
+                  <div class="product-cell">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;">MJ</div>
+                    Mike Johnson
+                  </div>
+                </td>
+                <td data-label="Email">mike@gmail.com</td>
+                <td data-label="Role"><span class="status delivered">User</span></td>
+                <td data-label="Orders">5</td>
+                <td data-label="Joined">Feb 2026</td>
+                <td data-label="Status"><span class="status pending">Inactive</span></td>
+              </tr>
+              <tr>
+                <td data-label="User">
+                  <div class="product-cell">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--green-primary); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;">ED</div>
+                    Emily Davis
+                  </div>
+                </td>
+                <td data-label="Email">emily@gmail.com</td>
+                <td data-label="Role"><span class="status delivered">User</span></td>
+                <td data-label="Orders">3</td>
+                <td data-label="Joined">Apr 2026</td>
+                <td data-label="Status"><span class="status cancelled">Banned</span></td>
+              </tr>
+              <tr>
+                <td data-label="User">
+                  <div class="product-cell">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--orange); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;">LB</div>
+                    Lisa Brown
+                  </div>
+                </td>
+                <td data-label="Email">lisa@gmail.com</td>
+                <td data-label="Role"><span class="status delivered">User</span></td>
+                <td data-label="Orders">15</td>
+                <td data-label="Joined">Jan 2026</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td data-label="User">
+                  <div class="product-cell">
+                    <div style="width: 36px; height: 36px; border-radius: 50%; background: var(--green-primary); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0;">TW</div>
+                    Tom Wilson
+                  </div>
+                </td>
+                <td data-label="Email">tom@gmail.com</td>
+                <td data-label="Role"><span class="status delivered">User</span></td>
+                <td data-label="Orders">7</td>
+                <td data-label="Joined">Mar 2026</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

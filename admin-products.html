@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Products - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin-dashboard.html" class="active">Admin</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Logout</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-body">
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="dashboard-sidebar-header">
+        <img src="images/stackly logo.webp" alt="Stackly">
+        <h2>Green<span>Harvest</span></h2>
+      </div>
+      <div class="dashboard-sidebar-user">
+        <div class="avatar" data-user="initial">A</div>
+        <div class="user-info">
+          <h4 data-user="name">Admin</h4>
+          <span data-user="role">admin</span>
+        </div>
+      </div>
+      <nav class="dashboard-sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="admin-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="admin-products.html" class="active"><i class="fas fa-box"></i> Products</a>
+        <a href="admin-orders.html"><i class="fas fa-shopping-cart"></i> Orders</a>
+        <a href="admin-users.html"><i class="fas fa-users"></i> Users</a>
+      </nav>
+      <div class="dashboard-sidebar-footer">
+        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <button class="dashboard-toggle" id="dashboardToggle"><i class="fas fa-bars"></i></button>
+
+      <div class="dashboard-topbar">
+        <h1>Products <span>Manage your product catalog</span></h1>
+       
+      </div>
+
+      <div class="dashboard-card">
+        <div class="dashboard-card-header">
+          <h3><i class="fas fa-box"></i> All Products (48)</h3>
+        </div>
+        <div class="dashboard-card-body">
+          <table class="dashboard-table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Sold</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Product">
+                  <div class="product-cell">
+                    <img src="images/product-vegetables.webp" alt="">
+                    Fresh Veggie Box
+                  </div>
+                </td>
+                <td data-label="Category">Vegetables</td>
+                <td data-label="Price">$24.99</td>
+                <td data-label="Stock">56</td>
+                <td data-label="Sold">234</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td data-label="Product">
+                  <div class="product-cell">
+                    <img src="images/product-berries.webp" alt="">
+                    Organic Berries
+                  </div>
+                </td>
+                <td data-label="Category">Fruits</td>
+                <td data-label="Price">$8.99</td>
+                <td data-label="Stock">120</td>
+                <td data-label="Sold">189</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td data-label="Product">
+                  <div class="product-cell">
+                    <img src="images/product-honey.webp" alt="">
+                    Raw Honey
+                  </div>
+                </td>
+                <td data-label="Category">Preserves</td>
+                <td data-label="Price">$12.50</td>
+                <td data-label="Stock">43</td>
+                <td data-label="Sold">156</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td data-label="Product">
+                  <div class="product-cell">
+                    <img src="images/product-fruits.webp" alt="">
+                    Seasonal Fruits
+                  </div>
+                </td>
+                <td data-label="Category">Fruits</td>
+                <td data-label="Price">$18.99</td>
+                <td data-label="Stock">78</td>
+                <td data-label="Sold">142</td>
+                <td data-label="Status"><span class="status delivered">Active</span></td>
+              </tr>
+              <tr>
+                <td data-label="Product">
+                  <div class="product-cell">
+                    <img src="images/product-eggs.webp" alt="">
+                    Free Range Eggs
+                  </div>
+                </td>
+                <td data-label="Category">Dairy</td>
+                <td data-label="Price">$6.99</td>
+                <td data-label="Stock">92</td>
+                <td data-label="Sold">128</td>
+                <td data-label="Status"><span class="status pending">Low Stock</span></td>
+              </tr>
+              <tr>
+                <td data-label="Product">
+                  <div class="product-cell">
+                    <img src="images/product-herbs.webp" alt="">
+                    Fresh Herbs
+                  </div>
+                </td>
+                <td data-label="Category">Herbs</td>
+                <td data-label="Price">$5.99</td>
+                <td data-label="Stock">4</td>
+                <td data-label="Sold">98</td>
+                <td data-label="Status"><span class="status cancelled">Out of Stock</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

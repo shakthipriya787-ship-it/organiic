@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="user-dashboard.html" class="active">Dashboard</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Logout</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-body">
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="dashboard-sidebar-header">
+        <img src="images/stackly logo.webp" alt="Stackly">
+        <h2>Green<span>Harvest</span></h2>
+      </div>
+      <div class="dashboard-sidebar-user">
+        <div class="avatar" data-user="initial">U</div>
+        <div class="user-info">
+          <h4 data-user="name">User</h4>
+          <span data-user="role">user</span>
+        </div>
+      </div>
+      <nav class="dashboard-sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="user-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a>
+        <a href="user-wishlist.html"><i class="fas fa-heart"></i> Wishlist</a>
+      </nav>
+      <div class="dashboard-sidebar-footer">
+        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <button class="dashboard-toggle" id="dashboardToggle"><i class="fas fa-bars"></i></button>
+
+      <div class="dashboard-topbar">
+        <h1>My Profile</h1>
+        <div class="dashboard-topbar-right">
+          <a href="#" class="dashboard-notif">
+            <i class="fas fa-bell"></i>
+            <span class="badge">3</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-user-edit"></i> Personal Information</h3>
+              <a href="#"><i class="fas fa-edit"></i> Edit</a>
+            </div>
+            <div class="dashboard-card-body">
+              <form style="display: grid; gap: 16px;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                  <div class="auth-field">
+                    <label for="profileFname">First Name</label>
+                    <div class="auth-input-wrapper">
+                      <i class="fas fa-user"></i>
+                      <input type="text" id="profileFname" value="John" style="width: 100%; padding: 12px 0; border: none; background: transparent; outline: none; font-size: 0.95rem; color: var(--text-dark);">
+                    </div>
+                  </div>
+                  <div class="auth-field">
+                    <label for="profileLname">Last Name</label>
+                    <div class="auth-input-wrapper">
+                      <i class="fas fa-user"></i>
+                      <input type="text" id="profileLname" value="Doe" style="width: 100%; padding: 12px 0; border: none; background: transparent; outline: none; font-size: 0.95rem; color: var(--text-dark);">
+                    </div>
+                  </div>
+                </div>
+                <div class="auth-field">
+                  <label for="profileEmail">Email Address</label>
+                  <div class="auth-input-wrapper">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="profileEmail" value="john@gmail.com" data-user="email" style="width: 100%; padding: 12px 0; border: none; background: transparent; outline: none; font-size: 0.95rem; color: var(--text-dark);">
+                  </div>
+                </div>
+                <div class="auth-field">
+                  <label for="profilePhone">Phone Number</label>
+                  <div class="auth-input-wrapper">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" id="profilePhone" value="+1 (555) 987-6543" style="width: 100%; padding: 12px 0; border: none; background: transparent; outline: none; font-size: 0.95rem; color: var(--text-dark);">
+                  </div>
+                </div>
+                <button type="button" class="btn btn-primary" style="justify-self: start;">Save Changes</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="dashboard-card">
+            <div class="dashboard-card-header">
+              <h3><i class="fas fa-lock"></i> Change Password</h3>
+            </div>
+            <div class="dashboard-card-body">
+              <form style="display: grid; gap: 16px;">
+                <div class="auth-field">
+                  <label for="currentPw">Current Password</label>
+                  <div class="auth-input-wrapper">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="currentPw" placeholder="Enter current password" style="width: 100%; padding: 12px 0; border: none; background: transparent; outline: none; font-size: 0.95rem; color: var(--text-dark);">
+                  </div>
+                </div>
+                <div class="auth-field">
+                  <label for="newPw">New Password</label>
+                  <div class="auth-input-wrapper">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="newPw" placeholder="Enter new password" style="width: 100%; padding: 12px 0; border: none; background: transparent; outline: none; font-size: 0.95rem; color: var(--text-dark);">
+                  </div>
+                </div>
+                <div class="auth-field">
+                  <label for="confirmPw">Confirm New Password</label>
+                  <div class="auth-input-wrapper">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="confirmPw" placeholder="Confirm new password" style="width: 100%; padding: 12px 0; border: none; background: transparent; outline: none; font-size: 0.95rem; color: var(--text-dark);">
+                  </div>
+                </div>
+                <button type="button" class="btn btn-primary" style="justify-self: start;">Update Password</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

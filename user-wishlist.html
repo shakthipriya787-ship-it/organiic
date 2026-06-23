@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist - Stackly</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="user-dashboard.html" class="active">Dashboard</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Logout</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-body">
+    <aside class="dashboard-sidebar" id="dashboardSidebar">
+      <div class="dashboard-sidebar-header">
+        <img src="images/stackly logo.webp" alt="Stackly">
+        <h2>Stackly<span>Organic</span></h2>
+      </div>
+      <div class="dashboard-sidebar-user">
+        <div class="avatar" data-user="initial">U</div>
+        <div class="user-info">
+          <h4 data-user="name">User</h4>
+          <span data-user="role">user</span>
+        </div>
+      </div>
+      <nav class="dashboard-sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="user-dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a>
+        <a href="user-orders.html"><i class="fas fa-shopping-bag"></i> My Orders</a>
+        <a href="user-wishlist.html" class="active"><i class="fas fa-heart"></i> Wishlist</a>
+      </nav>
+      <div class="dashboard-sidebar-footer">
+        <a href="login.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+      </div>
+    </aside>
+
+    <main class="dashboard-main">
+      <button class="dashboard-toggle" id="dashboardToggle"><i class="fas fa-bars"></i></button>
+
+      <div class="dashboard-topbar">
+        <h1>My Wishlist <span>Products you love</span></h1>
+       
+      </div>
+
+      <div class="dashboard-card">
+        <div class="dashboard-card-header">
+          <h3><i class="fas fa-heart"></i> Saved Items (8)</h3>
+          <a href="products.html"><i class="fas fa-shopping-bag"></i> Continue Shopping</a>
+        </div>
+        <div class="dashboard-card-body">
+          <div class="wishlist-grid" style="grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));">
+            <div class="wishlist-item">
+              <img src="images/product-berries.webp" alt="Organic Berries">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Organic Berries</h4>
+                <div class="price">$8.99</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+            <div class="wishlist-item">
+              <img src="images/product-honey.webp" alt="Raw Honey">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Raw Honey</h4>
+                <div class="price">$12.50</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+            <div class="wishlist-item">
+              <img src="images/product-herbs.webp" alt="Fresh Herbs">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Fresh Herbs</h4>
+                <div class="price">$5.99</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+            <div class="wishlist-item">
+              <img src="images/product-tea.webp" alt="Herbal Tea">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Herbal Tea</h4>
+                <div class="price">$9.25</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+            <div class="wishlist-item">
+              <img src="images/product-vegetables.webp" alt="Fresh Veggie Box">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Fresh Veggie Box</h4>
+                <div class="price">$24.99</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+            <div class="wishlist-item">
+              <img src="images/product-fruits.webp" alt="Seasonal Fruits">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Seasonal Fruits</h4>
+                <div class="price">$18.99</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+            <div class="wishlist-item">
+              <img src="images/product-preserves.webp" alt="Organic Preserves">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Organic Preserves</h4>
+                <div class="price">$11.50</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+            <div class="wishlist-item">
+              <img src="images/product-salad.webp" alt="Salad Mix">
+              <button class="wishlist-remove"><i class="fas fa-times"></i></button>
+              <div class="wishlist-info">
+                <h4>Organic Salad Mix</h4>
+                <div class="price">$7.99</div>
+                <a href="#" class="btn btn-primary" style="display: block; text-align: center; padding: 6px 0; font-size: 0.78rem; margin-top: 6px;">Add to Cart</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

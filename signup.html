@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - GreenHarvest</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Login</a></li>
+        <li class="nav-auth"><a href="signup.html" class="btn-auth btn-auth-signup active">Sign Up</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <section class="auth-section">
+    <div class="auth-container">
+      <div class="auth-card">
+        <div class="auth-header">
+          <a href="index.html" class="auth-back-home"><i class="fas fa-arrow-left"></i> Back to Home</a>
+          <img src="images/stackly logo.webp" alt="Stackly">
+          <h1>Join Stackly</h1>
+          <p>Create your account and start shopping organic</p>
+        </div>
+        <form class="auth-form" id="signupForm">
+          <div class="auth-field">
+            <label for="signupUsername">Username</label>
+            <div class="auth-input-wrapper">
+              <i class="fas fa-user"></i>
+              <input type="text" id="signupUsername" placeholder="Choose a username" required>
+            </div>
+          </div>
+          <div class="auth-field">
+            <label for="signupEmail">Email Address</label>
+            <div class="auth-input-wrapper">
+              <i class="fas fa-envelope"></i>
+              <input type="email" id="signupEmail" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="auth-field">
+            <label for="signupPassword">Password</label>
+            <div class="auth-input-wrapper">
+              <i class="fas fa-lock"></i>
+              <input type="password" id="signupPassword" placeholder="Create a password" required>
+              <i class="fas fa-eye toggle-password" onclick="togglePassword('signupPassword', this)"></i>
+            </div>
+          </div>
+          <div class="auth-field">
+            <label for="signupConfirm">Confirm Password</label>
+            <div class="auth-input-wrapper">
+              <i class="fas fa-lock"></i>
+              <input type="password" id="signupConfirm" placeholder="Confirm your password" required>
+              <i class="fas fa-eye toggle-password" onclick="togglePassword('signupConfirm', this)"></i>
+            </div>
+          </div>
+          <div class="auth-field">
+            <label for="signupRole">Select Role</label>
+            <div class="auth-input-wrapper">
+              <i class="fas fa-user-tag"></i>
+              <select id="signupRole" required>
+                <option value="" disabled selected>Choose your role</option>
+                <option value="user">User</option>
+                <option value="admin">Admin</option>
+              </select>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="auth-extra">
+            <label class="auth-remember">
+              <input type="checkbox" required> I agree to the <a href="#">Terms of Service</a> & <a href="#">Privacy Policy</a>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-orange auth-submit">Create Account</button>
+        </form>
+        <div class="auth-footer">
+          <p>Already have an account? <a href="login.html">Log in</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-stackly">
+            <a href="index.html"><img src="images/stackly logo.webp" alt="Stackly"></a>
+          </div>
+          <p>For over 25 years, Stackly has been dedicated to providing the finest organic produce while nurturing the land and supporting our community.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="products.html"><i class="fas fa-chevron-right"></i> Products</a></li>
+            <li><a href="blog.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Our Products</h4>
+          <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Vegetables</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Fruits</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Herbs & Spices</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Honey & Preserves</a></li>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> Gift Baskets</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><span><i class="fas fa-map-marker-alt"></i></span> 123 Farm Road, Green Valley, GV 54321</li>
+            <li><span><i class="fas fa-phone-alt"></i></span> +1 (555) 123-4567</li>
+            <li><span><i class="fas fa-envelope"></i></span> info@greenharvest.com</li>
+            <li><span><i class="fas fa-clock"></i></span> Mon - Sat: 8:00 AM - 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stackly Organic Farm. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stackly- Organic Farming</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+  <!-- ===== SECTION 2: NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/stackly logo.webp" alt="Stackly">
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-auth"><a href="login.html" class="btn-auth btn-auth-login">Login</a></li>
+        <li class="nav-auth"><a href="signup.html" class="btn-auth btn-auth-signup">Sign Up</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== SECTION 3: HERO SLIDER ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide">
+        <div class="hero-bg" style="background-image: url('images/hero-farm.webp');"></div>
+        <div class="hero-content">
+          <span class="badge">100% Organic</span>
+          <h1>Fresh From Our Farm to Your Table</h1>
+          <p>Discover the finest organic produce grown with love and care. No pesticides, no chemicals — just pure, natural goodness straight from nature.</p>
+          <div class="hero-buttons">
+            <a href="404.html" class="btn btn-orange">Shop Now</a>
+            <a href="404.html" class="btn btn-secondary" style="border-color: #fff; color: #fff;">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="hero-bg" style="background-image: url('images/hero-food.webp');"></div>
+        <div class="hero-content">
+          <span class="badge">Sustainable Farming</span>
+          <h1>Growing Healthy Food for a Better Tomorrow</h1>
+          <p>We believe in working with nature, not against it. Our sustainable practices ensure healthy soil, clean water, and nutritious food for generations to come.</p>
+          <div class="hero-buttons">
+            <a href="404.html" class="btn btn-orange">Our Products</a>
+            <a href="404.html" class="btn btn-secondary" style="border-color: #fff; color: #fff;">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="hero-bg" style="background-image: url('images/hero-harvest.webp');"></div>
+        <div class="hero-content">
+          <span class="badge">Farm Fresh</span>
+          <h1>Harvested at the Peak of Perfection</h1>
+          <p>From our fields to your doorstep — enjoy fruits and vegetables picked at their ripest, delivering unmatched flavor and nutrition in every bite.</p>
+          <div class="hero-buttons">
+            <a href="404.html" class="btn btn-orange">Browse Products</a>
+            <a href="404.html" class="btn btn-secondary" style="border-color: #fff; color: #fff;">Our Story</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots">
+      <button class="hero-dot active" data-index="0"></button>
+      <button class="hero-dot" data-index="1"></button>
+      <button class="hero-dot" data-index="2"></button>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 4: FEATURES ===== -->
+  <section class="features section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Us</h2>
+        <p>We are committed to providing the highest quality organic produce while caring for the planet.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+          <h3>100% Organic</h3>
+          <p>All our products are certified organic, grown without synthetic pesticides, herbicides, or GMOs.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-truck"></i></div>
+          <h3>Farm Direct</h3>
+          <p>We deliver straight from our farm to your doorstep, ensuring maximum freshness and minimal carbon footprint.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-recycle"></i></div>
+          <h3>Sustainable</h3>
+          <p>Our eco-friendly farming practices protect biodiversity, conserve water, and build healthy soil.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Certified Quality</h3>
+          <p>We hold the highest organic certifications and undergo regular inspections to maintain our standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 5: ABOUT ===== -->
+  <section class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="images/about-field.webp" alt="Organic farm field">
+        </div>
+        <div class="about-content">
+          <span class="subtitle">Our Story</span>
+          <h2>Growing Pure Food Since 1998</h2>
+          <p>Stackly began as a small family farm with a simple belief — that food should be grown in harmony with nature. For over two decades, we have nurtured our land using traditional methods passed down through generations, combined with modern organic practices.</p>
+          <p>Today, we are proud to serve thousands of families with fresh, chemical-free produce while inspiring a movement toward healthier, more sustainable living.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <h3 class="counter" data-target="25">0</h3>
+              <p>Years of Experience</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="counter" data-target="500">0</h3>
+              <p>Acres of Farmland</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="counter" data-target="10">0</h3>
+              <p>Happy Customers (K+)</p>
+            </div>
+          </div>
+          <a href="404.html" class="btn btn-primary">Discover Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 6: PRODUCTS ===== -->
+  <section class="products section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Products</h2>
+        <p>Explore our wide range of organic fruits, vegetables, and farm-fresh essentials.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/product-vegetables.webp" alt="Fresh Vegetables">
+            <span class="product-badge">New</span>
+          </div>
+          <div class="product-info">
+            <h3>Seasonal Vegetable Basket</h3>
+            <div class="product-meta">
+              <span class="price">$34.99</span>
+              <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+            </div>
+            <p>A handpicked selection of the season's freshest organic vegetables.</p>
+            <a href="404.html" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/product-fruits.webp" alt="Organic Fruits">
+          </div>
+          <div class="product-info">
+            <h3>Organic Fruit Collection</h3>
+            <div class="product-meta">
+              <span class="price">$42.99</span>
+              <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+            </div>
+            <p>Juicy, naturally sweet fruits picked at the peak of ripeness.</p>
+            <a href="404.html" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/product-honey.webp" alt="Organic Honey">
+            <span class="product-badge">Best Seller</span>
+          </div>
+          <div class="product-info">
+            <h3>Raw Organic Honey</h3>
+            <div class="product-meta">
+              <span class="price">$18.99</span>
+              <span class="rating"><i class="fas fa-star"></i> 5.0</span>
+            </div>
+            <p>Pure, unfiltered honey harvested from our own organic apiaries.</p>
+            <a href="404.html" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">
+            <img src="images/product-herbs.webp" alt="Organic Herbs">
+          </div>
+          <div class="product-info">
+            <h3>Fresh Herb Bundle</h3>
+            <div class="product-meta">
+              <span class="price">$12.99</span>
+              <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+            </div>
+            <p>Aromatic organic herbs perfect for seasoning your favorite dishes.</p>
+            <a href="404.html" class="btn btn-primary">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 7: TESTIMONIALS ===== -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <h2>What Our Customers Say</h2>
+        <p>Hear from the people who trust us to bring fresh, organic goodness to their tables.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"The quality of produce from GreenHarvest is unmatched. You can taste the difference in every bite. My family has been a customer for years!"</p>
+          <div class="testimonial-author">
+            <img src="images/testimonial-sarah.webp" alt="Sarah Johnson">
+            <div>
+              <h4>Sarah Johnson</h4>
+              <span>Home Cook & Mother</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"I run a farm-to-table restaurant and GreenHarvest is my go-to supplier. Their consistency and commitment to organic practices is outstanding."</p>
+          <div class="testimonial-author">
+            <img src="images/testimonial-michael.webp" alt="Michael Chen">
+            <div>
+              <h4>Michael Chen</h4>
+              <span>Chef & Restaurateur</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>"Switching to GreenHarvest was the best decision for my health. The vegetable basket is incredible value and everything arrives so fresh!"</p>
+          <div class="testimonial-author">
+            <img src="images/testimonial-emily.webp" alt="Emily Rodriguez">
+            <div>
+              <h4>Emily Rodriguez</h4>
+              <span>Health Enthusiast</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 8: BLOG ===== -->
+  <section class="blog section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Latest From Our Blog</h2>
+        <p>Tips, recipes, and stories from our organic farm and sustainable living community.</p>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="images/blog-garden.webp" alt="Organic gardening tips">
+          </div>
+          <div class="blog-body">
+            <span class="blog-date"><i class="far fa-calendar-alt"></i> June 12, 2026</span>
+            <h3>10 Tips for Starting Your Own Organic Garden</h3>
+            <p>Everything you need to know to grow your own organic vegetables at home, from soil preparation to pest management.</p>
+            <a href="404.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="images/blog-recipes.webp" alt="Healthy recipes">
+          </div>
+          <div class="blog-body">
+            <span class="blog-date"><i class="far fa-calendar-alt"></i> June 5, 2026</span>
+            <h3>5 Delicious Farm-to-Table Recipes for Summer</h3>
+            <p>Make the most of seasonal organic produce with these simple, nutritious recipes the whole family will love.</p>
+            <a href="404.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="./images/hero-farm_1_11zon.webp" alt="Sustainable farming">
+          </div>
+          <div class="blog-body">
+            <span class="blog-date"><i class="far fa-calendar-alt"></i> May 28, 2026</span>
+            <h3>How Regenerative Farming Helps Fight Climate Change</h3>
+            <p>Discover how our regenerative practices are capturing carbon, restoring soil health, and building a more resilient food system.</p>
+            <a href="404.html" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <h2>Stay Connected With GreenHarvest</h2>
+        <p>Subscribe to our newsletter for seasonal recipes, farming updates, and exclusive offers delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit" class="btn btn-orange">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+           <div class="footer-stackly">
+            <a href="index.html"><img src="images/stackly logo.webp" alt="Stackly"></a>
+          </div>
+         
+          <p>For over 25 years, Stackly has been dedicated to providing the finest organic produce while nurturing the land and supporting our community. We believe that healthy food should be accessible to everyone.</p>
+          <div class="footer-social">
+            <a href="404.html"><i class="fab fa-facebook-f"></i></a>
+            <a href="404.html"><i class="fab fa-instagram"></i></a>
+            <a href="404.html"><i class="fab fa-twitter"></i></a>
+            <a href="404.html"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Products</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Blog</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Our Products</h4>
+          <ul class="footer-links">
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Vegetables</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Fruits</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Herbs & Spices</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Honey & Preserves</a></li>
+            <li><a href="404.html"><i class="fas fa-chevron-right"></i> Gift Baskets</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><span><i class="fas fa-map-marker-alt"></i></span> 123 Farm Road, Green Valley, GV 54321</li>
+            <li><span><i class="fas fa-phone-alt"></i></span> +1 (555) 123-4567</li>
+            <li><span><i class="fas fa-envelope"></i></span> info@stackly.com</li>
+            <li><span><i class="fas fa-clock"></i></span> Mon - Sat: 8:00 AM - 6:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Stackly Organic Farm. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
